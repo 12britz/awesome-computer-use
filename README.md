@@ -46,6 +46,7 @@ The full package. These see your screen, click things, type things, and occasion
 - [Coworker](https://github.com/accomplish-ai/coworker) - Open-source AI desktop coworker that lives on your desktop (formerly Accomplish). `10.9k ⭐`.
 - [Fara](https://github.com/microsoft/fara) - Microsoft's family of frontier computer-use agent models (Fara 1.5). `6.1k ⭐`.
 - [Magentic-UI](https://github.com/microsoft/magentic-ui) - Human-centered web agent with approval workflows. `10.1k ⭐`.
+- [Minke Computer Use](https://github.com/heerte869-droid/minke) - DeepSeek Harness plugin for macOS app and Chrome page control with an independent animated cursor. `0 ⭐`.
 - [Cuse](https://github.com/cuse-dev/cuse) - Open framework for building CUA agents. `87 ⭐`.
 - [Clevrr Computer](https://github.com/Clevrr-AI/Clevrr-Computer) - Open-source Anthropic CUA with PyAutoGUI. `318 ⭐`.
 - [Surf](https://github.com/e2b-dev/surf) - OpenAI-powered CUA on E2B's virtual desktop (formerly Cuse Agent). `843 ⭐`.
