@@ -63,6 +63,7 @@ The full package. These see your screen, click things, type things, and occasion
 - [Open Cowork](https://github.com/coasty-ai/open-cowork) - Coasty's full-stack computer-use coworker, multi-provider BYO LLM. `130 ⭐`.
 - [Cua](https://github.com/trycua/cua) - Containers for computer-use agents. `21.2k ⭐`.
 - [Cybergod](https://github.com/james4ever0/agi_computer_control) - AGI computer control framework. `157 ⭐`.
+- [Open-Skydive](https://github.com/lancelin111/open-skydive) - Sub-100ms real-time macOS computer-use stack built on Freefall: Skydive-style cloud engine (Shadow KV + Micro-DSL + Guardian) + hardened Swift client + local voice and MCP server. `0 ⭐`.
 
 ## Browser Agents
 
