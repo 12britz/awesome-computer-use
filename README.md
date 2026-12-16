@@ -173,6 +173,7 @@ Keep your AI agent from burning down the house. Run it in a sandbox.
 Talk to your computer and it actually does things. Revolutionary.
 
 - [Fazm](https://github.com/mediar-ai/fazm) - Fully local macOS AI agent via voice. `312 ⭐`.
+- [OpenDive](https://github.com/elreco/opendive) - Voice and text desktop control via Cua Driver on Windows, macOS and Linux, with optional local Whisper transcription. `3 ⭐`.
 - [Voqal](https://github.com/voqal/voqal) - Voice-native AI agent, speech-to-code. `193 ⭐`.
 - [Voice Mirror](https://github.com/contextmirror/voice-mirror) - Voice-controlled AI overlay, Tauri plus Rust. `10 ⭐`.
 - [Colossus](https://github.com/richardanaya/colossus) - Voice-controlled multi-agent dev system. `15 ⭐`.
