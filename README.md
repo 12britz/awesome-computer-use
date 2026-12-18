@@ -63,6 +63,7 @@ The full package. These see your screen, click things, type things, and occasion
 - [Open Cowork](https://github.com/coasty-ai/open-cowork) - Coasty's full-stack computer-use coworker, multi-provider BYO LLM. `130 ⭐`.
 - [Cua](https://github.com/trycua/cua) - Containers for computer-use agents. `21.2k ⭐`.
 - [Cybergod](https://github.com/james4ever0/agi_computer_control) - AGI computer control framework. `157 ⭐`.
+- [Praxi-Bot](https://github.com/emreocell/Praxi-Bot) - Local-first AI agent platform built with Rust and Tauri that drives the desktop, browser and files, asking before actions that change something. `32 ⭐`.
 
 ## Browser Agents
 
