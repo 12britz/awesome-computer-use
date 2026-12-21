@@ -176,6 +176,7 @@ Talk to your computer and it actually does things. Revolutionary.
 - [Voqal](https://github.com/voqal/voqal) - Voice-native AI agent, speech-to-code. `193 ⭐`.
 - [Voice Mirror](https://github.com/contextmirror/voice-mirror) - Voice-controlled AI overlay, Tauri plus Rust. `10 ⭐`.
 - [Colossus](https://github.com/richardanaya/colossus) - Voice-controlled multi-agent dev system. `15 ⭐`.
+- [Starkmode](https://github.com/torreyleonard/starkmode) - Voice control for a Mac running ChatGPT Skydive, with a live desktop on iPhone or XREAL glasses. `0 ⭐`.
 - [Tankwork](https://github.com/agenttankos/tankwork) - Computer vision plus voice commands, macOS. `98 ⭐`.
 - [Desktop Agent Voice](https://github.com/ruslankoroy/desktop-agent) - CV plus Whisper voice input. `34 ⭐`.
 
