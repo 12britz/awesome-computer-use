@@ -76,6 +76,7 @@ For when your AI only needs to wreck things on the web.
 - [LaVague](https://github.com/lavague-ai/LaVague) - Natural language web automation. `6.4k ⭐`.
 - [UI-Act](https://github.com/TobiasNorlund/UI-Act) - Grounded UI interaction. `88 ⭐`.
 - [WebMarker](https://github.com/reidbarber/webmarker) - Web annotation for agents. `61 ⭐`.
+- [Nuri](https://github.com/lsszz2100/Nuri) - Open-source Windows AI browser that completes web tasks step by step using your own AI CLI subscription, with approval prompts for sensitive actions. `19 ⭐`.
 
 ## Mobile Agents
 
