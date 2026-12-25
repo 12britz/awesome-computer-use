@@ -177,6 +177,7 @@ Talk to your computer and it actually does things. Revolutionary.
 - [Voice Mirror](https://github.com/contextmirror/voice-mirror) - Voice-controlled AI overlay, Tauri plus Rust. `10 ⭐`.
 - [Colossus](https://github.com/richardanaya/colossus) - Voice-controlled multi-agent dev system. `15 ⭐`.
 - [Tankwork](https://github.com/agenttankos/tankwork) - Computer vision plus voice commands, macOS. `98 ⭐`.
+- [urPal](https://github.com/Sh1fuIs/urPal) - Windows agent by voice or text on Gemini Live, works in your real apps and asks before it sends or deletes. `19 ⭐`.
 - [Desktop Agent Voice](https://github.com/ruslankoroy/desktop-agent) - CV plus Whisper voice input. `34 ⭐`.
 
 ## Agent Memory
