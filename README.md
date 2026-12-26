@@ -252,6 +252,7 @@ Your browser, but smarter. And it does things for you.
 
 Your always-on AI buddy that lives in your system tray.
 
+- [Nothing](https://github.com/Navdeesh-Official/Nothing) - Native .NET 10 Windows 10/11 desktop AI with Hugging Face GGUF model library, offline Whisper, UIA3/CDP/OCR Computer Use, pixel-level password blackout, and loopback MCP server. `1 ⭐`.
 - [OpenClaw](https://github.com/openclaw/openclaw) - Multi-channel AI assistant with skills. `385.9k ⭐`.
 
 ## IDE-Based Agents
