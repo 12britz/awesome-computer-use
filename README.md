@@ -267,6 +267,7 @@ Coding agents that learned to use a mouse.
 The science behind the magic.
 
 - [Agent S](https://arxiv.org/abs/2410.08164) - Open agentic framework that uses computers like a human.
+- [TickCUA](https://arxiv.org/abs/2612.44286) - A 0.2M-parameter policy that remembers a brief alert and locates its report after the rows move.
 - [UI-TARS](https://arxiv.org/abs/2501.12326) - Pioneering automated GUI interaction with native agents.
 - [OSWorld](https://arxiv.org/abs/2404.07972) - Benchmarking multimodal agents for open-ended tasks in real computer environments. `NeurIPS 2024`.
 - [OS Agents Survey](https://openreview.net/forum?id=ed2f5ee6b84c3b118cb953b6e750486dbd700419) - Survey on MLLM-based agents for general computing devices use.
